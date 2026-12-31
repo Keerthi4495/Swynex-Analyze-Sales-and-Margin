@@ -63,7 +63,7 @@ Six validation checks (T01–T06) were documented:
 
 ## Files Included
 - Retail_Sales_Analysis.xlsx – Final analysis workbook and dashboard
-- retail-sales-raw.csv – Original dataset
+- retail-sales-raw.xlsx – Original dataset
 - data-dictionary.csv – Dataset column descriptions
 - validation-template.csv – Validation results
 
